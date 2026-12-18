@@ -4,7 +4,7 @@
 **Description:** Explainable Machine Learning for Intelligent Financial Fraud Detection.  
 **Release date:** 2026-12-19  
 **Model version:** 1.0.0  
-**Local directory:** `C:\Users\AASIR JAFFER\SENITINEIML`  
+**Local directory:** local Windows development checkout (personal path intentionally not published)  
 **Target repository:** https://github.com/aasirjaffer13/yechufraud
 
 ## 1. Release status
@@ -50,7 +50,7 @@ All local machine paths in executed notebook outputs were sanitized. No personal
 ## 3. Repository structure
 
 ```text
-sentinelml/  (local directory name retained for compatibility)
+yechufraud/
 ├── .github/workflows/ci.yml
 ├── api/
 │   ├── database/
@@ -272,7 +272,7 @@ Target repository: https://github.com/aasirjaffer13/yechufraud
 - Remote: `https://github.com/aasirjaffer13/yechufraud.git`
 - `git ls-remote origin refs/heads/main` resolved to the same initial commit hash after push.
 - GitHub API reported the repository as public with the expected description and `main` default branch.
-- The remote README contained YechuFraud branding and no AEGIS/SentinelML branding.
+- The remote README contained the current YechuFraud branding and no legacy project branding.
 - Remote screenshot assets returned HTTP 200 as `image/png`.
 - This report was subsequently updated with the verified publication details and committed to the same `main` branch; the live remote HEAD can be inspected at the repository URL.
 - No Git history existed before the local initialization, so there are no earlier commits that could contain secrets or prohibited data.
