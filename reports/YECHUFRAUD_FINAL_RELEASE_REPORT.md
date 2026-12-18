@@ -141,7 +141,7 @@ Additional recorded facts:
 - Notebook validation: four executed notebooks, zero execution errors.
 - Notebook personal-path sanitization: no local path markers remain.
 - Compose YAML validation: passed.
-- Documentation local-link validation: passed (pending final release-report link check after this file is committed).
+- Documentation local-link validation: passed, including the final release report after publication updates.
 
 ### Frontend
 
@@ -248,11 +248,12 @@ npm run dev -- --host 127.0.0.1
 
 Target repository: https://github.com/aasirjaffer13/yechufraud
 
-Repository description:
-
-> Explainable machine learning system for imbalanced financial fraud detection using XGBoost, SHAP, FastAPI and React.
-
-Publication status, commit hash, and remote verification are recorded in the final Git verification section added after the initial release commit.
+- Repository visibility: **public**
+- Default branch: **main**
+- Repository description: “Explainable machine learning system for imbalanced financial fraud detection using XGBoost, SHAP, FastAPI and React.”
+- Creation: succeeded through the existing authenticated Git Credential Manager session with `repo` scope; no token was printed, pasted into source, or committed.
+- The pre-existing `frauddetection` repository was inspected and left untouched.
+- No force push was used.
 
 ## 12. Remaining limitations
 
@@ -262,3 +263,16 @@ Publication status, commit hash, and remote verification are recorded in the fin
 - Docker/cloud runtime and live PostgreSQL deployment remain unverified locally.
 - Authentication, edge rate limiting, TLS, production observability, and backup drills remain future work.
 - No probability calibration has been applied.
+
+## 13. Git release verification
+
+- Git initialized locally on branch `main`.
+- Initial release commit: `fe49b8449c91f795eef1131e897328818fa1f790`
+- Commit message: `Initial release: YechuFraud Fraud Detection System`
+- Remote: `https://github.com/aasirjaffer13/yechufraud.git`
+- `git ls-remote origin refs/heads/main` resolved to the same initial commit hash after push.
+- GitHub API reported the repository as public with the expected description and `main` default branch.
+- The remote README contained YechuFraud branding and no AEGIS/SentinelML branding.
+- Remote screenshot assets returned HTTP 200 as `image/png`.
+- This report was subsequently updated with the verified publication details and committed to the same `main` branch; the live remote HEAD can be inspected at the repository URL.
+- No Git history existed before the local initialization, so there are no earlier commits that could contain secrets or prohibited data.

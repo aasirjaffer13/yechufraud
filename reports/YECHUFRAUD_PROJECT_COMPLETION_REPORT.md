@@ -34,7 +34,7 @@ No cloud deployment is claimed. Docker is unavailable in this local environment,
 - Removed stale `.gitkeep` files and generated `tsconfig.tsbuildinfo`.
 - Added `.env.production.example` with required production variables.
 - Audited tracked source/docs/config for personal paths and credential-like strings; none were found outside ignored environments/node modules.
-- Checked Git state: the directory was **not** a Git repository. No Git initialization, commit, or push was performed.
+- Checked Git state during the audit: the directory was initially not a Git repository. The final release was subsequently initialized and pushed to the public `yechufraud` repository; see `reports/YECHUFRAUD_FINAL_RELEASE_REPORT.md`.
 
 ### Backend and database
 
@@ -397,7 +397,7 @@ docker compose --env-file .env.production up -d --build
 
 ## 11. Remaining tasks
 
-1. Initialize and commit the repository only after reviewing the staged file list and confirming author identity/remotes; no Git repository existed during this audit.
+1. Repository initialized, committed, and pushed to the public `yechufraud` repository; see the final release report for commit and remote verification.
 2. Run the Compose stack on a machine with Docker and perform a PostgreSQL live-migration/integration check.
 3. Add authentication, authorization, edge rate limiting, TLS, and production observability before any non-local exposure.
 4. Consider probability calibration and temporal drift monitoring as future modeling work.
