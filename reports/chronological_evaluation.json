@@ -1,0 +1,129 @@
+{
+  "protocol": "Fit the selected XGBoost configuration on the earliest 70% of rows, tune threshold on the next 15%, and evaluate the final 15%.",
+  "important_caveat": "This is a separate temporal stress test, not the primary stratified experiment. Fraud prevalence and transaction behavior differ across time segments, and the dataset spans only about two days.",
+  "model_version": "1.0.0",
+  "duplicates_removed_before_split": 1081,
+  "splits": {
+    "train": {
+      "rows": 198607,
+      "fraud": 366
+    },
+    "validation": {
+      "rows": 42558,
+      "fraud": 55
+    },
+    "test": {
+      "rows": 42561,
+      "fraud": 52
+    }
+  },
+  "time_boundaries": {
+    "train_max": 132905.0,
+    "validation_min": 132906.0,
+    "validation_max": 151319.0,
+    "test_min": 151320.0
+  },
+  "scale_pos_weight_from_training_only": 541.6420765027323,
+  "validation": {
+    "threshold": 0.9553585648536682,
+    "accuracy": 0.9996945345175995,
+    "precision": 0.9772727272727273,
+    "recall": 0.7818181818181819,
+    "f1": 0.8686868686868687,
+    "roc_auc": 0.9918773648063346,
+    "pr_auc": 0.85104123224723,
+    "balanced_accuracy": 0.8908973270335998,
+    "false_positive_rate": 2.3527750982283602e-05,
+    "false_negative_rate": 0.21818181818181817,
+    "confusion_matrix": {
+      "true_negative": 42502,
+      "false_positive": 1,
+      "false_negative": 12,
+      "true_positive": 43
+    },
+    "support": {
+      "legitimate": 42503,
+      "fraud": 55
+    }
+  },
+  "test": {
+    "threshold": 0.9553585648536682,
+    "accuracy": 0.9995535819177181,
+    "precision": 0.8837209302325582,
+    "recall": 0.7307692307692307,
+    "f1": 0.8,
+    "roc_auc": 0.9796120097644481,
+    "pr_auc": 0.7593325852257751,
+    "balanced_accuracy": 0.8653258043093137,
+    "false_positive_rate": 0.00011762215060340164,
+    "false_negative_rate": 0.2692307692307692,
+    "confusion_matrix": {
+      "true_negative": 42504,
+      "false_positive": 5,
+      "false_negative": 14,
+      "true_positive": 38
+    },
+    "support": {
+      "legitimate": 42509,
+      "fraud": 52
+    },
+    "calibration": {
+      "brier_score": 0.0008280956277193262,
+      "log_loss": 0.004707884075264916,
+      "expected_calibration_error": 0.0020156466854320387,
+      "reliability_table": [
+        {
+          "count": 4257,
+          "mean_predicted_probability": 2.2527240354818405e-05,
+          "observed_fraud_rate": 0.0
+        },
+        {
+          "count": 4256,
+          "mean_predicted_probability": 5.0097904415752805e-05,
+          "observed_fraud_rate": 0.0
+        },
+        {
+          "count": 4256,
+          "mean_predicted_probability": 8.235655886687197e-05,
+          "observed_fraud_rate": 0.0
+        },
+        {
+          "count": 4256,
+          "mean_predicted_probability": 0.00012365932719634505,
+          "observed_fraud_rate": 0.0
+        },
+        {
+          "count": 4256,
+          "mean_predicted_probability": 0.000179689753899321,
+          "observed_fraud_rate": 0.0
+        },
+        {
+          "count": 4256,
+          "mean_predicted_probability": 0.00026583169591661254,
+          "observed_fraud_rate": 0.0
+        },
+        {
+          "count": 4256,
+          "mean_predicted_probability": 0.0004147007411414332,
+          "observed_fraud_rate": 0.0
+        },
+        {
+          "count": 4256,
+          "mean_predicted_probability": 0.0007050730171859574,
+          "observed_fraud_rate": 0.00046992481203007516
+        },
+        {
+          "count": 4256,
+          "mean_predicted_probability": 0.0014870034682733372,
+          "observed_fraud_rate": 0.00046992481203007516
+        },
+        {
+          "count": 4256,
+          "mean_predicted_probability": 0.02904404056799218,
+          "observed_fraud_rate": 0.011278195488721804
+        }
+      ],
+      "interpretation": "Scores are treated as uncalibrated unless this validation evidence supports otherwise. No post-hoc calibration was applied."
+    }
+  }
+}

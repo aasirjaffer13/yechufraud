@@ -1,0 +1,256 @@
+{
+  "model_version": "1.0.0",
+  "validation": {
+    "threshold": 0.9106132984161377,
+    "accuracy": 0.999530064146244,
+    "precision": 0.9473684210526315,
+    "recall": 0.7605633802816901,
+    "f1": 0.84375,
+    "roc_auc": 0.9736482347294083,
+    "pr_auc": 0.8444404527411833,
+    "balanced_accuracy": 0.8802463860549855,
+    "false_positive_rate": 7.060817171907362e-05,
+    "false_negative_rate": 0.23943661971830985,
+    "confusion_matrix": {
+      "true_negative": 42485,
+      "false_positive": 3,
+      "false_negative": 17,
+      "true_positive": 54
+    },
+    "support": {
+      "legitimate": 42488,
+      "fraud": 71
+    },
+    "calibration": {
+      "brier_score": 0.0008194859689467571,
+      "log_loss": 0.005278067628887502,
+      "expected_calibration_error": 0.0030830473423574685,
+      "reliability_table": [
+        {
+          "count": 4256,
+          "mean_predicted_probability": 2.48511633322595e-05,
+          "observed_fraud_rate": 0.0
+        },
+        {
+          "count": 4256,
+          "mean_predicted_probability": 5.760916629232017e-05,
+          "observed_fraud_rate": 0.0
+        },
+        {
+          "count": 4256,
+          "mean_predicted_probability": 9.703722975574149e-05,
+          "observed_fraud_rate": 0.0
+        },
+        {
+          "count": 4256,
+          "mean_predicted_probability": 0.00015056184590895626,
+          "observed_fraud_rate": 0.00046992481203007516
+        },
+        {
+          "count": 4256,
+          "mean_predicted_probability": 0.00022668089342942107,
+          "observed_fraud_rate": 0.0
+        },
+        {
+          "count": 4255,
+          "mean_predicted_probability": 0.0003459733455183617,
+          "observed_fraud_rate": 0.0
+        },
+        {
+          "count": 4256,
+          "mean_predicted_probability": 0.000560342897632583,
+          "observed_fraud_rate": 0.0
+        },
+        {
+          "count": 4256,
+          "mean_predicted_probability": 0.0009871401228276528,
+          "observed_fraud_rate": 0.00023496240601503758
+        },
+        {
+          "count": 4256,
+          "mean_predicted_probability": 0.0021995923807275573,
+          "observed_fraud_rate": 0.00023496240601503758
+        },
+        {
+          "count": 4256,
+          "mean_predicted_probability": 0.04222364616348352,
+          "observed_fraud_rate": 0.01574248120300752
+        }
+      ],
+      "interpretation": "Scores are treated as uncalibrated unless this validation evidence supports otherwise. No post-hoc calibration was applied."
+    }
+  },
+  "test": {
+    "threshold": 0.9106132984161377,
+    "accuracy": 0.9993890833901172,
+    "precision": 0.8461538461538461,
+    "recall": 0.7746478873239436,
+    "f1": 0.8088235294117647,
+    "roc_auc": 0.9668723364476067,
+    "pr_auc": 0.7848631404708161,
+    "balanced_accuracy": 0.8872062633757734,
+    "false_positive_rate": 0.00023536057239691206,
+    "false_negative_rate": 0.22535211267605634,
+    "confusion_matrix": {
+      "true_negative": 42478,
+      "false_positive": 10,
+      "false_negative": 16,
+      "true_positive": 55
+    },
+    "support": {
+      "legitimate": 42488,
+      "fraud": 71
+    },
+    "calibration": {
+      "brier_score": 0.0009089045412494191,
+      "log_loss": 0.0060680085426635146,
+      "expected_calibration_error": 0.002862146872536887,
+      "reliability_table": [
+        {
+          "count": 4256,
+          "mean_predicted_probability": 2.4796821790894175e-05,
+          "observed_fraud_rate": 0.00023496240601503758
+        },
+        {
+          "count": 4256,
+          "mean_predicted_probability": 5.751946378639236e-05,
+          "observed_fraud_rate": 0.0
+        },
+        {
+          "count": 4256,
+          "mean_predicted_probability": 9.537770393024374e-05,
+          "observed_fraud_rate": 0.0
+        },
+        {
+          "count": 4256,
+          "mean_predicted_probability": 0.00014739163833823988,
+          "observed_fraud_rate": 0.0
+        },
+        {
+          "count": 4256,
+          "mean_predicted_probability": 0.0002258008194554637,
+          "observed_fraud_rate": 0.0
+        },
+        {
+          "count": 4255,
+          "mean_predicted_probability": 0.0003495816388698218,
+          "observed_fraud_rate": 0.00023501762632197415
+        },
+        {
+          "count": 4256,
+          "mean_predicted_probability": 0.0005641293641963415,
+          "observed_fraud_rate": 0.00023496240601503758
+        },
+        {
+          "count": 4256,
+          "mean_predicted_probability": 0.000988535615405474,
+          "observed_fraud_rate": 0.0
+        },
+        {
+          "count": 4256,
+          "mean_predicted_probability": 0.002182706914656346,
+          "observed_fraud_rate": 0.00046992481203007516
+        },
+        {
+          "count": 4256,
+          "mean_predicted_probability": 0.04024703804518646,
+          "observed_fraud_rate": 0.01550751879699248
+        }
+      ],
+      "interpretation": "Scores are treated as uncalibrated unless this validation evidence supports otherwise. No post-hoc calibration was applied."
+    }
+  },
+  "comparison": [
+    {
+      "experiment": "logistic_regression",
+      "stage": "baseline",
+      "pr_auc": 0.6876612934952377,
+      "roc_auc": 0.9648845340921446,
+      "precision": 0.8059701492537313,
+      "recall": 0.7605633802816901,
+      "f1": 0.782608695652174,
+      "threshold": 0.056324275246989686
+    },
+    {
+      "experiment": "random_forest",
+      "stage": "baseline",
+      "pr_auc": 0.8269192217889255,
+      "roc_auc": 0.9528571116020167,
+      "precision": 0.9824561403508771,
+      "recall": 0.7887323943661971,
+      "f1": 0.875,
+      "threshold": 0.48861111111111116
+    },
+    {
+      "experiment": "xgboost",
+      "stage": "baseline",
+      "pr_auc": 0.8262019815695092,
+      "roc_auc": 0.9746231578891538,
+      "precision": 0.9642857142857143,
+      "recall": 0.7605633802816901,
+      "f1": 0.8503937007874016,
+      "threshold": 0.39955371618270874
+    },
+    {
+      "experiment": "isolation_forest",
+      "stage": "baseline",
+      "pr_auc": 0.08657863471047685,
+      "roc_auc": 0.9277048565162394,
+      "precision": 0.20270270270270271,
+      "recall": 0.2112676056338028,
+      "f1": 0.20689655172413793,
+      "threshold": 0.9990764591233298
+    },
+    {
+      "experiment": "xgboost_scale_pos_weight",
+      "stage": "imbalance",
+      "pr_auc": 0.8444404527411833,
+      "roc_auc": 0.9736482347294083,
+      "precision": 0.9473684210526315,
+      "recall": 0.7605633802816901,
+      "f1": 0.84375,
+      "threshold": 0.9106132984161377
+    },
+    {
+      "experiment": "xgboost_random_undersampling",
+      "stage": "imbalance",
+      "pr_auc": 0.7405501308230815,
+      "roc_auc": 0.9798136872449155,
+      "precision": 0.896551724137931,
+      "recall": 0.7323943661971831,
+      "f1": 0.8062015503875969,
+      "threshold": 0.9798886179924011
+    },
+    {
+      "experiment": "xgboost_smote",
+      "stage": "imbalance",
+      "pr_auc": 0.8389908288746084,
+      "roc_auc": 0.976572009727353,
+      "precision": 1.0,
+      "recall": 0.7746478873239436,
+      "f1": 0.873015873015873,
+      "threshold": 0.9343196749687195
+    },
+    {
+      "experiment": "xgboost_smote_undersampling",
+      "stage": "imbalance",
+      "pr_auc": 0.8354238000160457,
+      "roc_auc": 0.9748830490000823,
+      "precision": 0.9333333333333333,
+      "recall": 0.7887323943661971,
+      "f1": 0.8549618320610687,
+      "threshold": 0.9646406769752502
+    },
+    {
+      "experiment": "final_selected_model",
+      "stage": "selected",
+      "pr_auc": 0.8444404527411833,
+      "roc_auc": 0.9736482347294083,
+      "precision": 0.9473684210526315,
+      "recall": 0.7605633802816901,
+      "f1": 0.84375,
+      "threshold": 0.9106132984161377
+    }
+  ],
+  "evaluation_policy": "Threshold and model were selected using training/validation only. The test partition was evaluated once after selection."
+}

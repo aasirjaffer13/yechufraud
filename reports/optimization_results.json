@@ -1,0 +1,199 @@
+{
+  "selected_baseline": "xgboost_scale_pos_weight",
+  "baseline_validation": {
+    "threshold": 0.9106132984161377,
+    "accuracy": 0.999530064146244,
+    "precision": 0.9473684210526315,
+    "recall": 0.7605633802816901,
+    "f1": 0.84375,
+    "roc_auc": 0.9736482347294083,
+    "pr_auc": 0.8444404527411833,
+    "balanced_accuracy": 0.8802463860549855,
+    "false_positive_rate": 7.060817171907362e-05,
+    "false_negative_rate": 0.23943661971830985,
+    "confusion_matrix": {
+      "true_negative": 42485,
+      "false_positive": 3,
+      "false_negative": 17,
+      "true_positive": 54
+    },
+    "support": {
+      "legitimate": 42488,
+      "fraud": 71
+    }
+  },
+  "search": {
+    "method": "RandomizedSearchCV",
+    "scoring": "average_precision",
+    "cv_folds": 5,
+    "n_iter": 10,
+    "random_state": 42,
+    "elapsed_seconds": 598.8879668,
+    "best_cv_pr_auc": 0.8446825749686828,
+    "best_params": {
+      "classifier__subsample": 1.0,
+      "classifier__scale_pos_weight": 299.512084592145,
+      "classifier__reg_lambda": 0.5,
+      "classifier__n_estimators": 300,
+      "classifier__min_child_weight": 6,
+      "classifier__max_depth": 6,
+      "classifier__learning_rate": 0.025,
+      "classifier__gamma": 0.3,
+      "classifier__colsample_bytree": 0.8
+    },
+    "trials": [
+      {
+        "rank_test_score": 1,
+        "mean_test_score": 0.8446825749686828,
+        "std_test_score": 0.0279721652570709,
+        "mean_fit_time": 11.851669979095458,
+        "params": "{'classifier__subsample': 1.0, 'classifier__scale_pos_weight': 299.512084592145, 'classifier__reg_lambda': 0.5, 'classifier__n_estimators': 300, 'classifier__min_child_weight': 6, 'classifier__max_depth': 6, 'classifier__learning_rate': 0.025, 'classifier__gamma': 0.3, 'classifier__colsample_bytree': 0.8}"
+      },
+      {
+        "rank_test_score": 2,
+        "mean_test_score": 0.8439466772074684,
+        "std_test_score": 0.0291950329645727,
+        "mean_fit_time": 7.572201347351074,
+        "params": "{'classifier__subsample': 1.0, 'classifier__scale_pos_weight': 599.02416918429, 'classifier__reg_lambda': 1.0, 'classifier__n_estimators': 200, 'classifier__min_child_weight': 1, 'classifier__max_depth': 5, 'classifier__learning_rate': 0.06, 'classifier__gamma': 1.0, 'classifier__colsample_bytree': 1.0}"
+      },
+      {
+        "rank_test_score": 3,
+        "mean_test_score": 0.842534283855793,
+        "std_test_score": 0.0346404583459823,
+        "mean_fit_time": 12.795886039733888,
+        "params": "{'classifier__subsample': 0.9, 'classifier__scale_pos_weight': 24.47497025910941, 'classifier__reg_lambda': 1.0, 'classifier__n_estimators': 300, 'classifier__min_child_weight': 6, 'classifier__max_depth': 5, 'classifier__learning_rate': 0.025, 'classifier__gamma': 1.0, 'classifier__colsample_bytree': 0.65}"
+      },
+      {
+        "rank_test_score": 4,
+        "mean_test_score": 0.8409299931098204,
+        "std_test_score": 0.0346227607757678,
+        "mean_fit_time": 23.39031791687012,
+        "params": "{'classifier__subsample': 1.0, 'classifier__scale_pos_weight': 599.02416918429, 'classifier__reg_lambda': 3.0, 'classifier__n_estimators': 450, 'classifier__min_child_weight': 3, 'classifier__max_depth': 5, 'classifier__learning_rate': 0.025, 'classifier__gamma': 0.0, 'classifier__colsample_bytree': 0.65}"
+      },
+      {
+        "rank_test_score": 5,
+        "mean_test_score": 0.8307135974024424,
+        "std_test_score": 0.0359747770026459,
+        "mean_fit_time": 8.87524185180664,
+        "params": "{'classifier__subsample': 0.9, 'classifier__scale_pos_weight': 299.512084592145, 'classifier__reg_lambda': 0.5, 'classifier__n_estimators': 200, 'classifier__min_child_weight': 3, 'classifier__max_depth': 6, 'classifier__learning_rate': 0.025, 'classifier__gamma': 0.3, 'classifier__colsample_bytree': 0.65}"
+      },
+      {
+        "rank_test_score": 6,
+        "mean_test_score": 0.8254180658347223,
+        "std_test_score": 0.0408323507860084,
+        "mean_fit_time": 13.380353689193726,
+        "params": "{'classifier__subsample': 0.75, 'classifier__scale_pos_weight': 599.02416918429, 'classifier__reg_lambda': 0.5, 'classifier__n_estimators': 300, 'classifier__min_child_weight': 6, 'classifier__max_depth': 5, 'classifier__learning_rate': 0.025, 'classifier__gamma': 0.3, 'classifier__colsample_bytree': 1.0}"
+      },
+      {
+        "rank_test_score": 7,
+        "mean_test_score": 0.8178688158095222,
+        "std_test_score": 0.0547514448690523,
+        "mean_fit_time": 10.94525890350342,
+        "params": "{'classifier__subsample': 0.9, 'classifier__scale_pos_weight': 599.02416918429, 'classifier__reg_lambda': 3.0, 'classifier__n_estimators': 300, 'classifier__min_child_weight': 1, 'classifier__max_depth': 3, 'classifier__learning_rate': 0.06, 'classifier__gamma': 1.0, 'classifier__colsample_bytree': 1.0}"
+      },
+      {
+        "rank_test_score": 8,
+        "mean_test_score": 0.7947761513789824,
+        "std_test_score": 0.0503210495801178,
+        "mean_fit_time": 11.224487686157229,
+        "params": "{'classifier__subsample': 0.75, 'classifier__scale_pos_weight': 24.47497025910941, 'classifier__reg_lambda': 3.0, 'classifier__n_estimators': 200, 'classifier__min_child_weight': 6, 'classifier__max_depth': 3, 'classifier__learning_rate': 0.025, 'classifier__gamma': 0.0, 'classifier__colsample_bytree': 0.8}"
+      },
+      {
+        "rank_test_score": 9,
+        "mean_test_score": 0.7929287309917034,
+        "std_test_score": 0.0496639425564611,
+        "mean_fit_time": 8.164567232131958,
+        "params": "{'classifier__subsample': 0.9, 'classifier__scale_pos_weight': 1198.04833836858, 'classifier__reg_lambda': 3.0, 'classifier__n_estimators': 200, 'classifier__min_child_weight': 6, 'classifier__max_depth': 4, 'classifier__learning_rate': 0.04, 'classifier__gamma': 0.3, 'classifier__colsample_bytree': 1.0}"
+      },
+      {
+        "rank_test_score": 10,
+        "mean_test_score": 0.7626495512268566,
+        "std_test_score": 0.062018169827794,
+        "mean_fit_time": 6.413529777526856,
+        "params": "{'classifier__subsample': 1.0, 'classifier__scale_pos_weight': 299.512084592145, 'classifier__reg_lambda': 0.5, 'classifier__n_estimators': 200, 'classifier__min_child_weight': 1, 'classifier__max_depth': 3, 'classifier__learning_rate': 0.04, 'classifier__gamma': 0.0, 'classifier__colsample_bytree': 0.8}"
+      }
+    ]
+  },
+  "tuned_validation": {
+    "threshold": 0.9827479720115662,
+    "accuracy": 0.9995770577316196,
+    "precision": 1.0,
+    "recall": 0.7464788732394366,
+    "f1": 0.8548387096774194,
+    "roc_auc": 0.9820900549218868,
+    "pr_auc": 0.803061788177429,
+    "balanced_accuracy": 0.8732394366197183,
+    "false_positive_rate": 0.0,
+    "false_negative_rate": 0.2535211267605634,
+    "confusion_matrix": {
+      "true_negative": 42488,
+      "false_positive": 0,
+      "false_negative": 18,
+      "true_positive": 53
+    },
+    "support": {
+      "legitimate": 42488,
+      "fraud": 71
+    },
+    "calibration": {
+      "brier_score": 0.0007563047946268633,
+      "log_loss": 0.005094464026021338,
+      "expected_calibration_error": 0.0028358306034691506,
+      "reliability_table": [
+        {
+          "count": 4256,
+          "mean_predicted_probability": 0.0002930626129708067,
+          "observed_fraud_rate": 0.0
+        },
+        {
+          "count": 4256,
+          "mean_predicted_probability": 0.00037862029649091654,
+          "observed_fraud_rate": 0.0
+        },
+        {
+          "count": 4256,
+          "mean_predicted_probability": 0.00047062227078873217,
+          "observed_fraud_rate": 0.0
+        },
+        {
+          "count": 4256,
+          "mean_predicted_probability": 0.0006125314747826048,
+          "observed_fraud_rate": 0.0
+        },
+        {
+          "count": 4256,
+          "mean_predicted_probability": 0.0007791742452826654,
+          "observed_fraud_rate": 0.0
+        },
+        {
+          "count": 4255,
+          "mean_predicted_probability": 0.0009609926414137573,
+          "observed_fraud_rate": 0.00023501762632197415
+        },
+        {
+          "count": 4256,
+          "mean_predicted_probability": 0.001220456113022598,
+          "observed_fraud_rate": 0.00023496240601503758
+        },
+        {
+          "count": 4256,
+          "mean_predicted_probability": 0.0016759742535569764,
+          "observed_fraud_rate": 0.0
+        },
+        {
+          "count": 4256,
+          "mean_predicted_probability": 0.0029500519258978506,
+          "observed_fraud_rate": 0.00023496240601503758
+        },
+        {
+          "count": 4256,
+          "mean_predicted_probability": 0.03569871051111381,
+          "observed_fraud_rate": 0.015977443609022556
+        }
+      ],
+      "interpretation": "Scores are treated as uncalibrated unless this validation evidence supports otherwise. No post-hoc calibration was applied."
+    }
+  },
+  "selected_model": "xgboost_scale_pos_weight",
+  "selection_reason": "Untuned baseline retained because tuning did not improve validation PR-AUC."
+}

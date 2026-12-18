@@ -1,0 +1,160 @@
+{
+  "model_version": "1.0.0",
+  "threshold": 0.9106132984161377,
+  "transaction": {
+    "probability": 0.0012904867762699723,
+    "base_value_log_odds": 1.553465485572815,
+    "contributions": [
+      {
+        "feature": "V3",
+        "contribution": -2.044194221496582,
+        "direction": "decreases_risk"
+      },
+      {
+        "feature": "V14",
+        "contribution": -1.5420726537704468,
+        "direction": "decreases_risk"
+      },
+      {
+        "feature": "V11",
+        "contribution": -1.0280218124389648,
+        "direction": "decreases_risk"
+      },
+      {
+        "feature": "V15",
+        "contribution": -0.7445206046104431,
+        "direction": "decreases_risk"
+      },
+      {
+        "feature": "V10",
+        "contribution": -0.6270564198493958,
+        "direction": "decreases_risk"
+      },
+      {
+        "feature": "V27",
+        "contribution": -0.48753640055656433,
+        "direction": "decreases_risk"
+      },
+      {
+        "feature": "Time",
+        "contribution": -0.40525031089782715,
+        "direction": "decreases_risk"
+      },
+      {
+        "feature": "V12",
+        "contribution": 0.3254427909851074,
+        "direction": "increases_risk"
+      },
+      {
+        "feature": "V23",
+        "contribution": -0.282931923866272,
+        "direction": "decreases_risk"
+      },
+      {
+        "feature": "V7",
+        "contribution": -0.26454466581344604,
+        "direction": "decreases_risk"
+      },
+      {
+        "feature": "Amount",
+        "contribution": -0.2566175162792206,
+        "direction": "decreases_risk"
+      },
+      {
+        "feature": "V19",
+        "contribution": -0.2384427934885025,
+        "direction": "decreases_risk"
+      },
+      {
+        "feature": "V26",
+        "contribution": 0.21282371878623962,
+        "direction": "increases_risk"
+      },
+      {
+        "feature": "V20",
+        "contribution": -0.180869922041893,
+        "direction": "decreases_risk"
+      },
+      {
+        "feature": "V24",
+        "contribution": -0.16461683809757233,
+        "direction": "decreases_risk"
+      },
+      {
+        "feature": "V4",
+        "contribution": 0.1596483439207077,
+        "direction": "increases_risk"
+      },
+      {
+        "feature": "V13",
+        "contribution": -0.12766987085342407,
+        "direction": "decreases_risk"
+      },
+      {
+        "feature": "V21",
+        "contribution": -0.12662950158119202,
+        "direction": "decreases_risk"
+      },
+      {
+        "feature": "V17",
+        "contribution": 0.08056455105543137,
+        "direction": "increases_risk"
+      },
+      {
+        "feature": "V18",
+        "contribution": -0.0787394642829895,
+        "direction": "decreases_risk"
+      },
+      {
+        "feature": "V5",
+        "contribution": -0.07743803411722183,
+        "direction": "decreases_risk"
+      },
+      {
+        "feature": "V9",
+        "contribution": -0.07433750480413437,
+        "direction": "decreases_risk"
+      },
+      {
+        "feature": "V25",
+        "contribution": -0.05212016403675079,
+        "direction": "decreases_risk"
+      },
+      {
+        "feature": "V8",
+        "contribution": -0.05166492611169815,
+        "direction": "decreases_risk"
+      },
+      {
+        "feature": "V28",
+        "contribution": -0.04872556030750275,
+        "direction": "decreases_risk"
+      },
+      {
+        "feature": "V6",
+        "contribution": -0.0422392338514328,
+        "direction": "decreases_risk"
+      },
+      {
+        "feature": "V1",
+        "contribution": -0.03953087329864502,
+        "direction": "decreases_risk"
+      },
+      {
+        "feature": "V22",
+        "contribution": -0.03682585060596466,
+        "direction": "decreases_risk"
+      },
+      {
+        "feature": "V2",
+        "contribution": 0.025889679789543152,
+        "direction": "increases_risk"
+      },
+      {
+        "feature": "V16",
+        "contribution": 0.013317274861037731,
+        "direction": "increases_risk"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+"""YechuFraud FastAPI application package."""

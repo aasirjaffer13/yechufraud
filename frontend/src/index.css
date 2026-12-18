@@ -1,0 +1,90 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  html {
+    @apply bg-charcoal antialiased;
+  }
+
+  body {
+    @apply min-h-screen bg-charcoal font-sans text-ink;
+    font-feature-settings: "cv02", "cv03", "cv04", "tnum";
+  }
+
+  ::selection {
+    @apply bg-accent/35 text-white;
+  }
+
+  * {
+    scrollbar-color: #2a3c51 #080d14;
+  }
+
+  input[type="number"]::-webkit-inner-spin-button,
+  input[type="number"]::-webkit-outer-spin-button {
+    margin: 0;
+    -webkit-appearance: none;
+  }
+
+  input[type="number"] {
+    -moz-appearance: textfield;
+  }
+}
+
+@layer components {
+  .panel {
+    @apply rounded-xl border border-line/80 bg-navy shadow-panel;
+  }
+
+  .button-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-accent px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-accent-bright hover:text-charcoal focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-bright disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .button-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg border border-line bg-panel px-4 py-2.5 text-sm font-medium text-slate-300 transition-colors hover:border-slate-500 hover:bg-panel-raised hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .field {
+    @apply w-full rounded-lg border border-line bg-charcoal/70 px-3 py-2.5 font-mono text-sm text-ink placeholder:font-sans placeholder:text-slate-600 transition-colors focus:border-accent/70 focus:outline-none focus:ring-1 focus:ring-accent/30;
+  }
+
+  .field-invalid {
+    @apply border-danger/70 focus:border-danger/80 focus:ring-danger/25;
+  }
+
+  .field-label {
+    @apply mb-1.5 block text-[11px] font-medium uppercase tracking-[0.1em] text-muted;
+  }
+
+  .table-shell {
+    @apply overflow-x-auto rounded-xl border border-line/80;
+  }
+
+  .table-base {
+    @apply w-full min-w-[680px] border-collapse text-left text-sm;
+  }
+
+  .table-base thead {
+    @apply border-b border-line bg-panel-raised/60 text-[11px] uppercase tracking-[0.1em] text-muted;
+  }
+
+  .table-base th {
+    @apply whitespace-nowrap px-4 py-3 font-medium;
+  }
+
+  .table-base td {
+    @apply whitespace-nowrap border-b border-line/50 px-4 py-3.5 text-slate-300;
+  }
+
+  .table-base tbody tr:last-child td {
+    @apply border-b-0;
+  }
+
+  .table-base tbody tr {
+    @apply transition-colors hover:bg-panel-raised/40;
+  }
+}

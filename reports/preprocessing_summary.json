@@ -1,0 +1,75 @@
+{
+  "dataset": {
+    "relative_path": "data/raw/creditcard.csv",
+    "sha256": "76274b691b16a6c49d3f159c883398e03ccd6d1ee12d9d8ee38f4b4b98551a89",
+    "rows": 284807,
+    "columns": 31,
+    "missing_values": 0,
+    "infinite_feature_values": 0,
+    "exact_duplicate_rows": 1081,
+    "duplicate_feature_rows": 1081,
+    "legitimate_transactions": 284315,
+    "fraudulent_transactions": 492
+  },
+  "configuration": {
+    "random_seed": 42,
+    "duplicate_policy": "remove exact duplicate rows before splitting",
+    "primary_split": "stratified",
+    "train_fraction": 0.7,
+    "validation_fraction": 0.15,
+    "test_fraction": 0.15,
+    "scaler_demonstrated": "StandardScaler fitted on training data only",
+    "resampling": "none"
+  },
+  "deduplication": {
+    "removed_rows": 1081,
+    "remaining_rows": 283726,
+    "remaining_fraud_cases": 473
+  },
+  "stratified_split": {
+    "train": {
+      "rows": 198608,
+      "fraud_cases": 331,
+      "fraud_rate": 0.0016665995327479256
+    },
+    "validation": {
+      "rows": 42559,
+      "fraud_cases": 71,
+      "fraud_rate": 0.0016682722808336662
+    },
+    "test": {
+      "rows": 42559,
+      "fraud_cases": 71,
+      "fraud_rate": 0.0016682722808336662
+    }
+  },
+  "chronological_split": {
+    "train": {
+      "rows": 198607,
+      "fraud_cases": 366,
+      "fraud_rate": 0.0018428353482002145,
+      "minimum_time": 0.0,
+      "maximum_time": 132905.0
+    },
+    "validation": {
+      "rows": 42558,
+      "fraud_cases": 55,
+      "fraud_rate": 0.0012923539640020678,
+      "minimum_time": 132906.0,
+      "maximum_time": 151319.0
+    },
+    "test": {
+      "rows": 42561,
+      "fraud_cases": 52,
+      "fraud_rate": 0.0012217758041399402,
+      "minimum_time": 151320.0,
+      "maximum_time": 172792.0
+    }
+  },
+  "environment": {
+    "python": "3.13.7",
+    "numpy": "2.3.5",
+    "pandas": "3.0.5",
+    "scikit_learn": "1.9.0"
+  }
+}

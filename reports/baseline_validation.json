@@ -1,0 +1,127 @@
+{
+  "logistic_regression": {
+    "configuration": {
+      "family": "linear",
+      "scaling": "standard",
+      "class_weight": null
+    },
+    "threshold": 0.056324275246989686,
+    "metrics": {
+      "threshold": 0.056324275246989686,
+      "accuracy": 0.9992950962193661,
+      "precision": 0.8059701492537313,
+      "recall": 0.7605633802816901,
+      "f1": 0.782608695652174,
+      "roc_auc": 0.9648845340921446,
+      "pr_auc": 0.6876612934952377,
+      "balanced_accuracy": 0.880128705768787,
+      "false_positive_rate": 0.0003059687441159857,
+      "false_negative_rate": 0.23943661971830985,
+      "confusion_matrix": {
+        "true_negative": 42475,
+        "false_positive": 13,
+        "false_negative": 17,
+        "true_positive": 54
+      },
+      "support": {
+        "legitimate": 42488,
+        "fraud": 71
+      }
+    },
+    "training_seconds": 0.7943710999998075
+  },
+  "random_forest": {
+    "configuration": {
+      "family": "bagged trees",
+      "scaling": "none",
+      "class_weight": null
+    },
+    "threshold": 0.48861111111111116,
+    "metrics": {
+      "threshold": 0.48861111111111116,
+      "accuracy": 0.9996240513169953,
+      "precision": 0.9824561403508771,
+      "recall": 0.7887323943661971,
+      "f1": 0.875,
+      "roc_auc": 0.9528571116020167,
+      "pr_auc": 0.8269192217889255,
+      "balanced_accuracy": 0.8943544291544787,
+      "false_positive_rate": 2.3536057239691207e-05,
+      "false_negative_rate": 0.2112676056338028,
+      "confusion_matrix": {
+        "true_negative": 42487,
+        "false_positive": 1,
+        "false_negative": 15,
+        "true_positive": 56
+      },
+      "support": {
+        "legitimate": 42488,
+        "fraud": 71
+      }
+    },
+    "training_seconds": 572.6221218999999
+  },
+  "xgboost": {
+    "configuration": {
+      "family": "boosted trees",
+      "scaling": "none",
+      "class_weight": null
+    },
+    "threshold": 0.39955371618270874,
+    "metrics": {
+      "threshold": 0.39955371618270874,
+      "accuracy": 0.9995535609389319,
+      "precision": 0.9642857142857143,
+      "recall": 0.7605633802816901,
+      "f1": 0.8503937007874016,
+      "roc_auc": 0.9746231578891538,
+      "pr_auc": 0.8262019815695092,
+      "balanced_accuracy": 0.8802581540836054,
+      "false_positive_rate": 4.7072114479382414e-05,
+      "false_negative_rate": 0.23943661971830985,
+      "confusion_matrix": {
+        "true_negative": 42486,
+        "false_positive": 2,
+        "false_negative": 17,
+        "true_positive": 54
+      },
+      "support": {
+        "legitimate": 42488,
+        "fraud": 71
+      }
+    },
+    "training_seconds": 30.81076699999994
+  },
+  "isolation_forest": {
+    "configuration": {
+      "family": "unsupervised anomaly detection",
+      "labels_used_in_training": false,
+      "contamination": "auto",
+      "score_mapping": "quantile-transformed negative decision function"
+    },
+    "threshold": 0.9990764591233298,
+    "metrics": {
+      "threshold": 0.9990764591233298,
+      "accuracy": 0.9972978688409032,
+      "precision": 0.20270270270270271,
+      "recall": 0.2112676056338028,
+      "f1": 0.20689655172413793,
+      "roc_auc": 0.9277048565162394,
+      "pr_auc": 0.08657863471047685,
+      "balanced_accuracy": 0.6049394891283305,
+      "false_positive_rate": 0.0013886273771417813,
+      "false_negative_rate": 0.7887323943661971,
+      "confusion_matrix": {
+        "true_negative": 42429,
+        "false_positive": 59,
+        "false_negative": 56,
+        "true_positive": 15
+      },
+      "support": {
+        "legitimate": 42488,
+        "fraud": 71
+      }
+    },
+    "training_seconds": 22.810779500000535
+  }
+}
